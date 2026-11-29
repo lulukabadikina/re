@@ -1,0 +1,8 @@
+target/
+dbt_packages/
+logs/
+.venv/
+.DS_Store
+.user.yml
+spark_check/*.log
+__pycache__/

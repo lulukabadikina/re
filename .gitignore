@@ -4,3 +4,5 @@ logs/
 .venv/
 .DS_Store
 .user.yml
+spark_check/*.log
+__pycache__/
